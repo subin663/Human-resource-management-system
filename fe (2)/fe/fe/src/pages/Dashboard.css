@@ -1,0 +1,140 @@
+
+.dashboard-container {
+    padding: 24px;
+    background-color: #F9FAFB;
+    min-height: 100vh;
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.dashboard-icon {
+    width: 32px;
+    height: 32px;
+    color: #4F46E5;
+}
+
+.dashboard-subtitle {
+    font-size: 14px;
+    color: #6B7280;
+    margin: 0;
+}
+
+/* Summary Cards Grid */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .summary-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.stat-card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    border: 1px solid #E5E7EB;
+    display: flex;
+    align-items: center;
+}
+
+.stat-icon-wrapper {
+    padding: 16px;
+    border-radius: 8px;
+    margin-right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-icon {
+    width: 24px;
+    height: 24px;
+    color: white;
+}
+
+.stat-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6B7280;
+    margin: 0;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+
+/* Charts Grid */
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media (min-width: 1024px) {
+    .charts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.chart-container {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 1px 2px 0 rgba(168, 168, 168, 0.05);
+    border: 1px solid #E5E7EB;
+}
+
+.chart-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #1F2937;
+}
+
+.bg-blue { background-color: #3B82F6; }
+.bg-green { background-color: #10B981; }
+.bg-purple { background-color: #8B5CF6; }
+.bg-orange { background-color: #F97316; }
+
+/* Loading State */
+.loading-container {
+    padding: 32px;
+    text-align: center;
+    font-size: 18px;
+    color: #4B5563;
+}
+
+.error-message {
+    padding: 32px;
+    text-align: center;
+    color: #EF4444;
+    font-size: 18px;
+}

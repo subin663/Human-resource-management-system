@@ -1,0 +1,541 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|d:\\ntu\\thuctapcn\\todo\\src\\fe\\sourcebe\\core.cate\\biz\\qtluongbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\qtluongbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\qtluongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\qtluongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\permissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\permissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\testlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\testlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\biz\\accountbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\accountbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\providers\\oauthprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\providers\\oauthprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\biz\\calamviecbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\calamviecbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\models\\qtluongsearchmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\models\\qtluongsearchmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\biz\\nv_pcbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\nv_pcbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\biz\\phongbanbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\phongbanbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\biz\\nhanvienbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\biz\\nhanvienbiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\models\\phucapmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\models\\phucapmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\models\\phongbanmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\models\\phongbanmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\models\\nv_pcmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\models\\nv_pcmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\core.cate\\models\\qtluongmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9F77B-E45D-4EB6-8C6E-CC6E73EB643E}|Core.Cate\\Core.Cate.csproj|solutionrelative:core.cate\\models\\qtluongmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\chamcongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\chamcongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_data\\modules\\cate_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_data\\modules\\cate_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_data\\modules\\sys_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_data\\modules\\sys_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_data\\modules\\dashboard_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_data\\modules\\dashboard_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_data\\modules\\api_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_data\\modules\\api_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69BFABB-EE3B-4D42-8ED7-399A7E75FA73}|Modules.Cate\\Modules.Cate.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\modules.cate\\app_data\\modules\\cate_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C69BFABB-EE3B-4D42-8ED7-399A7E75FA73}|Modules.Cate\\Modules.Cate.csproj|solutionrelative:modules.cate\\app_data\\modules\\cate_storedprocedures.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\controllers\\api\\calamvieccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\controllers\\api\\calamvieccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BB973B-8277-4950-BFFD-C0BE12847D49}|TSFramework.Libs\\TSFramework.Libs.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\tsframework.libs\\baseapps\\basehttpapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7BB973B-8277-4950-BFFD-C0BE12847D49}|TSFramework.Libs\\TSFramework.Libs.csproj|solutionrelative:tsframework.libs\\baseapps\\basehttpapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\cenit.solution.toc.webapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}|CenIT.Solution.TOC.WebApp\\CenIT.Solution.TOC.WebApp.csproj|solutionrelative:cenit.solution.toc.webapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Caches\\MN_ChucVuCache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Core.Cate\\Caches\\MN_ChucVuCache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Modules.Cate\\bin\\Modules.Cate.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Modules.Cate\\bin\\Modules.Cate.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\AccountBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\AccountBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\AccountBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\AccountBiz.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:01:58.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CaLamViecBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\CaLamViecBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\CaLamViecBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\CaLamViecBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\CaLamViecBiz.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA5wCEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T07:24:00.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Startup.Auth.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\Startup.Auth.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Start\\Startup.Auth.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\Startup.Auth.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Start\\Startup.Auth.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAlwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T06:16:39.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NV_PCBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\NV_PCBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\NV_PCBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\NV_PCBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\NV_PCBiz.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAawB0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:27:57.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NhanVienBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\NhanVienBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\NhanVienBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\NhanVienBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\NhanVienBiz.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAlwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:25:22.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QTLuongController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\QTLuongController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\QTLuongController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\QTLuongController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\QTLuongController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAQwBAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:41:38.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QTLuongBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\QTLuongBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\QTLuongBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\QTLuongBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\QTLuongBiz.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAlwGQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:19:29.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PermissionController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\PermissionController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\PermissionController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\PermissionController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\PermissionController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:07:48.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestLoginController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\TestLoginController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\TestLoginController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\TestLoginController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\TestLoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:07:45.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QTLuongSearchModel.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\QTLuongSearchModel.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Models\\QTLuongSearchModel.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\QTLuongSearchModel.cs",
+              "RelativeToolTip": "Core.Cate\\Models\\QTLuongSearchModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:25:18.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PhuCapModel.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\PhuCapModel.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Models\\PhuCapModel.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\PhuCapModel.cs",
+              "RelativeToolTip": "Core.Cate\\Models\\PhuCapModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:25:17.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Startup.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Startup.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Startup.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Startup.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:39:57.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OAuthProvider.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Providers\\OAuthProvider.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Providers\\OAuthProvider.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Providers\\OAuthProvider.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Providers\\OAuthProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T07:26:49.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhongBanBiz.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\PhongBanBiz.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Biz\\PhongBanBiz.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Biz\\PhongBanBiz.cs",
+              "RelativeToolTip": "Core.Cate\\Biz\\PhongBanBiz.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwBEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:27:56.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PhongBanModel.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\PhongBanModel.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Models\\PhongBanModel.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\PhongBanModel.cs",
+              "RelativeToolTip": "Core.Cate\\Models\\PhongBanModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:25:11.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NV_PCModel.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\NV_PCModel.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Models\\NV_PCModel.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\NV_PCModel.cs",
+              "RelativeToolTip": "Core.Cate\\Models\\NV_PCModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:24:41.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QTLuongModel.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\QTLuongModel.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Models\\QTLuongModel.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Models\\QTLuongModel.cs",
+              "RelativeToolTip": "Core.Cate\\Models\\QTLuongModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwBAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:22:58.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Sys_StoredProcedures.xml",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Sys_StoredProcedures.xml",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Sys_StoredProcedures.xml",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Sys_StoredProcedures.xml",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Sys_StoredProcedures.xml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-06T18:52:03.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "API_StoredProcedures.xml",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\API_StoredProcedures.xml",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\API_StoredProcedures.xml",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\API_StoredProcedures.xml",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\API_StoredProcedures.xml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-06T18:51:56.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\NhanVienController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\NhanVienController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\NhanVienController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:00:40.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChamCongController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\ChamCongController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\ChamCongController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\ChamCongController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\ChamCongController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAhwCwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:31:05.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cate_StoredProcedures.xml",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-06T17:08:26.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Dashboard_StoredProcedures.xml",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Dashboard_StoredProcedures.xml",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Dashboard_StoredProcedures.xml",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Dashboard_StoredProcedures.xml",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Data\\Modules\\Dashboard_StoredProcedures.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-06T18:52:02.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Modules.Cate.dll",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Modules.Cate\\bin\\Modules.Cate.dll",
+              "RelativeDocumentMoniker": "Modules.Cate\\bin\\Modules.Cate.dll",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Modules.Cate\\bin\\Modules.Cate.dll",
+              "RelativeToolTip": "Modules.Cate\\bin\\Modules.Cate.dll",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
+              "WhenOpened": "2026-01-06T17:07:37.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Cate_StoredProcedures.xml",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Modules.Cate\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "RelativeDocumentMoniker": "Modules.Cate\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Modules.Cate\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "RelativeToolTip": "Modules.Cate\\App_Data\\Modules\\Cate_StoredProcedures.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-06T17:07:04.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SwaggerConfig.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\SwaggerConfig.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Start\\SwaggerConfig.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\SwaggerConfig.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Start\\SwaggerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:58:32.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CaLamViecController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\CaLamViecController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\CaLamViecController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\CaLamViecController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\CaLamViecController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:31:04.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BaseHttpApplication.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\TSFramework.Libs\\BaseApps\\BaseHttpApplication.cs",
+              "RelativeDocumentMoniker": "TSFramework.Libs\\BaseApps\\BaseHttpApplication.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\TSFramework.Libs\\BaseApps\\BaseHttpApplication.cs",
+              "RelativeToolTip": "TSFramework.Libs\\BaseApps\\BaseHttpApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:00:09.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T16:29:26.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Web.config",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Web.config",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Web.config",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Web.config",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAkwK8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-06T16:10:29.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs",
+              "RelativeDocumentMoniker": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs",
+              "RelativeToolTip": "CenIT.Solution.TOC.WebApp\\Controllers\\Api\\HomeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA/wBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:10:03.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MN_ChucVuCache.cs",
+              "DocumentMoniker": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Caches\\MN_ChucVuCache.cs",
+              "RelativeDocumentMoniker": "Core.Cate\\Caches\\MN_ChucVuCache.cs",
+              "ToolTip": "D:\\NTU\\ThucTapCN\\todo\\src\\fe\\SourceBE\\Core.Cate\\Caches\\MN_ChucVuCache.cs",
+              "RelativeToolTip": "Core.Cate\\Caches\\MN_ChucVuCache.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:05:32.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Provider xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<StoredProcedures ProviderName="CenIT.Provider.Major">
+		<!--Nhân viên-->
+		<Procedure Name="NhanVien_Save" Value="NhanVien_Save" />
+		<Procedure Name="NhanVien_Get" Value="NhanVien_Get" />
+		<Procedure Name="NhanVien_Delete" Value="NhanVien_Delete" />
+		<Procedure Name="NhanVien_GetByID" Value="NhanVien_GetByID" />
+
+		<!--Bộ phận/Phòng ban-->
+		<Procedure Name="PhongBan_Save" Value="PhongBan_Save" />
+		<Procedure Name="PhongBan_Get" Value="PhongBan_Get" />
+		<Procedure Name="PhongBan_Delete" Value="PhongBan_Delete" />
+		<Procedure Name="PhongBan_GetByID" Value="PhongBan_GetByID" />
+
+		<!--Chức vụ-->
+		<Procedure Name="ChucVu_Save" Value="ChucVu_Save" />
+		<Procedure Name="ChucVu_Get" Value="ChucVu_Get" />
+		<Procedure Name="ChucVu_Delete" Value="ChucVu_Delete" />
+		<Procedure Name="ChucVu_GetByID" Value="ChucVu_GetByID" />
+
+		<!--Ca làm việc-->
+		<Procedure Name="CaLamViec_Save" Value="CaLamViec_Save" />
+		<Procedure Name="CaLamViec_Get" Value="CaLamViec_Get" />
+		<Procedure Name="CaLamViec_Delete" Value="CaLamViec_Delete" />
+		<Procedure Name="CaLamViec_GetByID" Value="CaLamViec_GetByID" />
+
+		<!--Trạng thái-->
+		<Procedure Name="TrangThai_Save" Value="TrangThai_Save" />
+		<Procedure Name="TrangThai_Get" Value="TrangThai_Get" />
+		<Procedure Name="TrangThai_Delete" Value="TrangThai_Delete" />
+		<Procedure Name="TrangThai_GetByID" Value="TrangThai_GetByID" />
+
+		<!--Nghỉ phép-->
+		<Procedure Name="NghiPhep_Save" Value="NghiPhep_Save" />
+		<Procedure Name="NghiPhep_Get" Value="NghiPhep_Get" />
+		<Procedure Name="NghiPhep_Delete" Value="NghiPhep_Delete" />
+		<Procedure Name="NghiPhep_GetByID" Value="NghiPhep_GetByID" />
+
+		<!--Chấm công-->
+		<Procedure Name="ChamCong_Save" Value="ChamCong_Save" />
+		<Procedure Name="ChamCong_Get" Value="ChamCong_Get" />
+		<Procedure Name="ChamCong_Delete" Value="ChamCong_Delete" />
+		<Procedure Name="ChamCong_GetByID" Value="ChamCong_GetByID" />
+		
+		<!--Phụ cấp-->
+		<Procedure Name="PhuCap_Save" Value="PhuCap_Save" />
+		<Procedure Name="PhuCap_Get" Value="PhuCap_Get" />
+		<Procedure Name="PhuCap_Delete" Value="PhuCap_Delete" />
+		<Procedure Name="PhuCap_GetByID" Value="PhuCap_GetByID" />
+
+		<!--Nhân viên - Phụ cấp-->
+		<Procedure Name="NV_PC_Save" Value="NV_PC_Save" />
+		<Procedure Name="NV_PC_Get" Value="NV_PC_Get" />
+		<Procedure Name="NV_PC_Delete" Value="NV_PC_Delete" />
+		<Procedure Name="NV_PC_GetByID" Value="NV_PC_GetByID" />
+
+		<!--Quá trình Lương-->
+		<Procedure Name="QTLuong_Save" Value="QTLuong_Save" />
+		<Procedure Name="QTLuong_Get" Value="QTLuong_Get" />
+		<Procedure Name="QTLuong_Delete" Value="QTLuong_Delete" />
+		<Procedure Name="QTLuong_GetByID" Value="QTLuong_GetByID" />
+	</StoredProcedures>
+</Provider>

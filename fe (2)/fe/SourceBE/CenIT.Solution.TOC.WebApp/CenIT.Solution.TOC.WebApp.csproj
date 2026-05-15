@@ -1,0 +1,1997 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0BBB9BE8-79D6-4A04-81DF-615AE831F88C}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CenIT.Solution.TOC.WebApp</RootNamespace>
+    <AssemblyName>CenIT.Solution.TOC.WebApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44387</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Antlr3.Runtime, Version=3.5.0.2, Culture=neutral, PublicKeyToken=eb42632606e9261f, processorArchitecture=MSIL">
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="CaptchaMvc, Version=2.5.0.0, Culture=neutral, PublicKeyToken=fe46ad421dd3b0e6, processorArchitecture=MSIL">
+      <HintPath>..\packages\CaptchaMvc.Mvc5.1.5.0\lib\net45-full\CaptchaMvc.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.94.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.0.94.2\lib\net46\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.20.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.2.20.0\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.0.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.0.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.0.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Libraries\Authorities\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.0.3.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.0.3\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="FastMember, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FastMember.1.5.0\lib\net461\FastMember.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis, Version=1.68.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.1.68.0\lib\net462\Google.Apis.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth, Version=1.68.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Auth.1.68.0\lib\net462\Google.Apis.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Core, Version=1.68.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Core.1.68.0\lib\net462\Google.Apis.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Core, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Core.2.2.4\lib\net45\Microsoft.AspNet.Identity.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Owin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Owin.2.2.4\lib\net45\Microsoft.AspNet.Identity.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.Core, Version=2.4.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.SignalR.Core.2.4.3\lib\net45\Microsoft.AspNet.SignalR.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.SystemWeb, Version=2.4.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.3\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.2.1.1\lib\netstandard2.0\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin, Version=4.2.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.4.2.3\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb, Version=4.2.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Host.SystemWeb.4.2.3\lib\net45\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.4.2.2\lib\net45\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Cookies, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.Cookies.4.2.2\lib\net45\Microsoft.Owin.Security.Cookies.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.OAuth, Version=4.2.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.OAuth.4.2.2\lib\net45\Microsoft.Owin.Security.OAuth.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.2.0.1\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json.Bson, Version=1.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Quartz, Version=3.13.0.0, Culture=neutral, PublicKeyToken=f6b8c98a402cc8a4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Quartz.3.13.0\lib\net472\Quartz.dll</HintPath>
+    </Reference>
+    <Reference Include="Swashbuckle.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cd1bb07a5ac7c7bc, processorArchitecture=MSIL">
+      <HintPath>..\packages\Swashbuckle.Core.5.6.0\lib\net40\Swashbuckle.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.CodeDom, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.CodeDom.7.0.0\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.4.7.1\lib\net46\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.FileSystem.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.FileSystem.Primitives.4.0.1\lib\net46\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Packaging, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Packaging.4.0.0\lib\net46\System.IO.Packaging.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.6.0.0\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http, Version=5.3.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.3.0\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.Owin, Version=5.3.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Owin.5.3.0\lib\net45\System.Web.Http.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.3.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.3.0\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.3.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.3.0\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.3.0\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="WebActivatorEx, Version=2.0.0.0, Culture=neutral, PublicKeyToken=7b26dc2a43f6a0d4, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebActivatorEx.2.0\lib\net40\WebActivatorEx.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease, Version=1.6.5135.21930, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\Startup.Auth.cs" />
+    <Compile Include="App_Start\SwaggerConfig.cs" />
+    <Compile Include="App_Start\WebApiConfig.cs" />
+    <Compile Include="Controllers\Api\NhanVienController.cs" />
+    <Compile Include="Controllers\Api\PermissionController.cs" />
+    <Compile Include="Controllers\Api\PhongBanController.cs" />
+    <Compile Include="Controllers\Api\CaLamViecController.cs" />
+    <Compile Include="Controllers\Api\ChamCongController.cs" />
+    <Compile Include="Controllers\Api\ChucVuController.cs" />
+    <Compile Include="Controllers\Api\NghiPhepController.cs" />
+    <Compile Include="Controllers\Api\PhuCapController.cs" />
+    <Compile Include="Controllers\Api\NV_PCController.cs" />
+    <Compile Include="Controllers\Api\QTLuongController.cs" />
+    <Compile Include="Controllers\Api\TestLoginController.cs" />
+    <Compile Include="Controllers\Api\TrangThaiController.cs" />
+    <Compile Include="Controllers\Api\DashboardController.cs" />
+    <Compile Include="Controllers\ErrorController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\ChangePasswordModel.cs" />
+    <Compile Include="Models\FileInfoModel.cs" />
+    <Compile Include="Models\HeaderMenuModel.cs" />
+    <Compile Include="Models\InvSiteModel.cs" />
+    <Compile Include="Models\LanguageModel.cs" />
+    <Compile Include="Models\LoginModel.cs" />
+    <Compile Include="Models\ResetPasswordModel.cs" />
+    <Compile Include="Models\SignUpModel.cs" />
+    <Compile Include="Models\SysLogModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Providers\OAuthProvider.cs" />
+    <Compile Include="Providers\RefreshTokenProvider.cs" />
+    <Compile Include="Startup.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\Modules\API_StoredProcedures.xml" />
+    <Content Include="App_Data\Modules\Cate_StoredProcedures.xml" />
+    <Content Include="App_Data\Modules\Dashboard_StoredProcedures.xml" />
+    <Content Include="App_Data\Modules\Sys_StoredProcedures.xml" />
+    <Content Include="Contents\Base\css\Style.css" />
+    <Content Include="Contents\Base\imgs\avatar-default.png" />
+    <Content Include="Contents\Base\imgs\bg-toc.jpg" />
+    <Content Include="Contents\Base\imgs\bg-vnpt.png" />
+    <Content Include="Contents\Base\imgs\confirm.jpg" />
+    <Content Include="Contents\Base\imgs\confirm1.jpg" />
+    <Content Include="Contents\Base\imgs\confirm_code.png" />
+    <Content Include="Contents\Base\imgs\icons\ic-add.svg" />
+    <Content Include="Contents\Base\imgs\icons\ic-clock.svg" />
+    <Content Include="Contents\Base\imgs\icons\ic-delete.svg" />
+    <Content Include="Contents\Base\imgs\icons\ic-nearby.svg" />
+    <Content Include="Contents\Base\imgs\icons\ic-note.svg" />
+    <Content Include="Contents\Base\imgs\app.ico" />
+    <Content Include="Contents\Base\imgs\logo-quochuy.png" />
+    <Content Include="Contents\Base\imgs\logo-vnpt.png" />
+    <Content Include="Contents\Base\imgs\logo_footer.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\browser\demo.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\browser\demo.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\node\app-resolve.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\node\asset-finder.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\node\constants.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\node\hbs-helpers.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\app\node\pagelist.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\favicon.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar1.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar1.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar2.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar3.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar3.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar4.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar4.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar5.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar5.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar6.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\avatar7.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\profile-pic.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\avatar\user.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\body-bg-1.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\body-bg-2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\credits.txt" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\1.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\3.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\4.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\5.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\6.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\7.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\8.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\9.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\credits.txt" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb1.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb3.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb4.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb5.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb6.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb7.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb8.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\gallery\thumb9.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\app-store-badge.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\be-flexible.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\credits.txt" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\do-more.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\google-play-badge.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\ipad.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\iphone8-dash2.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\layout-code.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\mobile-dash1.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\mobile-dash2.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\mobile-dash3.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\preview.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\travel-footer.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\travel-header-2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\travel-header.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\travel1.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\landing\travel2.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\login-bg-1.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\login-bg-2.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\login-bg-3.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\login-bg-4.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\camera.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\credits.txt" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\gaming-console.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\running-shoes.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\smart-speaker.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\product\wireless-headphone.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\profile-about.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\image\user.jpg" />
+    <Content Include="Contents\Base\plugins\ace_v4\build\banner.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\build\postcss.config.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\build\rollup.config.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\build\zip-package-builder.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-font.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-slim.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-themes.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-themes.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\ace-slim.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\ace-themes.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\ace-themes.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\ace.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\ace.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\bootstrap.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\rtl\bootstrap.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\js\ace.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\js\ace.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\accordions.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\alerts.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\asides.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\badges.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\button-groups.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\buttons.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\calendar.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\cards.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\charts.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\coming-soon.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\dashboard-2.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\dashboard-3.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\dashboard-4.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\dashboard.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\dropdowns.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\form-basic.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\form-more.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\form-upload.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\form-wizard.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\form-wysiwyg.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\gallery.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\horizontal.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\icons.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\landing-page-1.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\landing-page-2.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\modals.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-error.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-inbox.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-invoice.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-login.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-pricing.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-profile.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\page-search.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\pagination.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\starter.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\table-basic.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\table-bootstrap.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\table-datatables.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\table-jqgrid.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\tabs.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\tooltips.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\treeview.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\two-menus-1.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\html\typography.html" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\aside.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\card.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\event-handler.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\fileinput.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\general.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\index.umd.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\scroll-top.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\scrollbar.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\sidebar.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\sticky.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\tab-scroll.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\tab-swipe.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\toaster.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\util.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\src\wysiwyg.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\karma.conf.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\aside.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\card.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\fileinput.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\general.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\sidebar.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\sticky.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\tab.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\js\tests\unit\toaster.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\all.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\brands.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\fontawesome.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\regular.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\solid.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\svg-with-js.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\css\v4-shims.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-brands-400.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-regular-400.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-solid-900.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40jaames\iro\dist\iro.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\aos\dist\aos.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\aos\dist\aos.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\autosize\dist\autosize.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\basictable\dist\css\basictable.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\basictable\dist\js\jquery.basictable.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootbox\bootbox.all.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-colorpicker\dist\css\bootstrap-colorpicker.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-colorpicker\dist\js\bootstrap-colorpicker.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-duallistbox\dist\bootstrap-duallistbox.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-duallistbox\dist\jquery.bootstrap-duallistbox.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-markdown\css\bootstrap-markdown.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-markdown\js\bootstrap-markdown.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-maxlength\dist\bootstrap-maxlength.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-select\dist\css\bootstrap-select.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-select\dist\js\bootstrap-select.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-star-rating\css\star-rating.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-star-rating\js\star-rating.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-table\dist\bootstrap-table.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-table\dist\bootstrap-table.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-table\dist\extensions\export\bootstrap-table-export.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-table\dist\extensions\mobile\bootstrap-table-mobile.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-table\dist\extensions\print\bootstrap-table-print.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-tagsinput\dist\bootstrap-tagsinput.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-touchspin\dist\jquery.bootstrap-touchspin.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap-wysiwyg\js\bootstrap-wysiwyg.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap\dist\css\bootstrap-reboot.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap\dist\css\bootstrap.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\bootstrap\dist\js\bootstrap.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chart.js\dist\chart.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chartist\dist\chartist.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chartist\dist\chartist.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chartjs\dist\chart.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chosen-js\chosen.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\chosen-js\chosen.jquery.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\code-prettify\src\run_prettify.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-bs4\css\datatables.bootstrap4.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-bs4\js\datatables.bootstrap4.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons-bs4\css\buttons.bootstrap4.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons-bs4\js\buttons.bootstrap4.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons\js\buttons.colvis.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons\js\buttons.html5.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons\js\buttons.print.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-buttons\js\datatables.buttons.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-colreorder\js\datatables.colreorder.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-responsive\js\datatables.responsive.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables.net-select\js\datatables.select.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\datatables\media\js\jquery.datatables.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\dropzone\dist\dropzone.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\dropzone\dist\dropzone.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eonasdan-bootstrap-datetimepicker\build\css\bootstrap-datetimepicker.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eonasdan-bootstrap-datetimepicker\src\js\bootstrap-datetimepicker.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\es6-object-assign\dist\object-assign-auto.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\eva-icons.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\fonts\eva-icons.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\flot\dist\es5\jquery.flot.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\all.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\brands.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\fontawesome.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\regular.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\solid.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\svg-with-js.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\css\v4-shims.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-brands-400.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-regular-400.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-solid-900.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\free-jqgrid\css\ui.jqgrid.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\free-jqgrid\js\jquery.jqgrid.src.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fullcalendar\main.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fullcalendar\main.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\holderjs\holder.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\inputmask\dist\jquery.inputmask.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\interactjs\dist\interact.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\ion-rangeslider\css\ion.rangeslider.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\ion-rangeslider\js\ion.rangeslider.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jam-icons\css\jam.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jam-icons\fonts\jam-icons.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jqtree\jqtree.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jqtree\tree.jquery.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jquery-knob\dist\jquery.knob.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jquery-validation\dist\jquery.validate.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jquery.hotkeys\jquery.hotkeys.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jquery\dist\jquery.form.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jquery\dist\jquery.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\lunr\lunr.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\mark.js\dist\jquery.mark.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\markdown\lib\markdown.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\moment\moment.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\node-waves\dist\waves.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\node-waves\dist\waves.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\nouislider\distribute\nouislider.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\nouislider\distribute\nouislider.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\default-skin\default-skin.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\default-skin\default-skin.png" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\default-skin\default-skin.svg" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\default-skin\preloader.gif" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\photoswipe-ui-default.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\photoswipe.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\photoswipe\dist\photoswipe.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\popper.js\dist\umd\popper.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\popperjs\dist\umd\popper.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\prism-themes\themes\prism-material-light.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\prismjs\plugins\line-highlight\prism-line-highlight.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\prismjs\plugins\line-highlight\prism-line-highlight.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\prismjs\prism.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\dist\css\select2.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\dist\js\select2.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ar.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\az.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\bg.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ca.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\cs.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\da.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\de.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\el.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\en.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\es.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\et.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\eu.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\fa.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\fi.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\fr.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\gl.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\he.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\hi.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\hr.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\hu.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\id.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\is.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\it.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ja.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\km.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ko.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\lt.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\lv.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\mk.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ms.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\nb.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\nl.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\pl.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\pt-BR.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\pt.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ro.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\ru.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\sk.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\sr-Cyrl.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\sr.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\sv.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\th.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\tr.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\uk.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\vi.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\zh-CN.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\select2\i18n\zh-TW.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\smartwizard\dist\css\smart_wizard.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\smartwizard\dist\css\smart_wizard_theme_circles.min.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\smartwizard\dist\js\jquery.smartwizard.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\sortablejs\sortable.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\summernote\dist\summernote-lite.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\summernote\dist\summernote-lite.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\sweetalert2\dist\sweetalert2.all.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\tableexport.jquery.plugin\tableexport.min.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\tiny-date-picker\date-range-picker.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\tiny-date-picker\dist\date-range-picker.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\tiny-date-picker\tiny-date-picker.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\typeahead.js\dist\typeahead.bundle.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\typeaheadjs\dist\typeahead.bundle.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\typeaheadjs\dist\typeahead.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\alerts\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\asides\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\asides\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\buttons\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\buttons\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\calendar\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\cards\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\cards\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\charts\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\charts\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\coming-soon\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\coming-soon\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-2\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-2\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-2\page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-3\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-4\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-4\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-4\page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard-4\page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard\page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dashboard\page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\dropdowns\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-basic\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-more\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-upload\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-wizard\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-wysiwyg\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\form-wysiwyg\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\gallery\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\horizontal\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\horizontal\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\icons\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\icons\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-1\page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-1\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-1\page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-1\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-2\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\landing-page-2\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\modals\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-inbox\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-inbox\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-login\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-login\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-login\page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-login\page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-profile\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-profile\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\page-search\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-basic\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-basic\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-bootstrap\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-datatables\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-datatables\%40page-style.css" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\table-jqgrid\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\tabs\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\tooltips\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\treeview\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\pages\two-menus-1\%40page-script.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-autocomplete\bootstrap-autocomplete.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-autocomplete\bootstrap-autocomplete.min.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\css\bootstrap-datetimepicker.css" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\css\bootstrap-datetimepicker.min.css" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\js\bootstrap-datetimepicker.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\js\bootstrap-datetimepicker.min.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\js\moment-with-locales.js" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\js\moment-with-locales.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.bootstrap.css" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.bootstrap.js" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.bootstrap.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.checkboxes.css" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.checkboxes.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\dataTables.select.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\css\dataTables.autoFill.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\css\dataTables.autoFill.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\columns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\complete-callback.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\fill-both.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\fill-horizontal.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\scrolling.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\examples\step-callback.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\images\filler.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\js\dataTables.autoFill.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\js\dataTables.autoFill.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\AutoFill\Readme.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.bootstrap.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.bootstrap.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.bootstrap4.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.bootstrap4.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.dataTables.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.dataTables.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.foundation.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.foundation.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.jqueryui.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.jqueryui.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.semanticui.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\buttons.semanticui.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.bootstrap.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.bootstrap.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.bootstrap4.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.bootstrap4.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.colVis.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.colVis.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.flash.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.flash.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.foundation.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.foundation.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.html5.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.html5.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.jqueryui.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.jqueryui.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.print.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.print.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.semanticui.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\buttons.semanticui.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\dataTables.buttons.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\js\dataTables.buttons.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\swf\flashExport.swf" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\css\dataTables.colReorder.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\css\dataTables.colReorder.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\alt_insert.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\colvis.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\col_filter.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\fixedcolumns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\fixedheader.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\jqueryui.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\new_init.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\predefined.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\realtime.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\reset.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\scrolling.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\server_side.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\examples\state_save.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\images\insert.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\js\dataTables.colReorder.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\js\dataTables.colReorder.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\License.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\css\dataTables.colVis.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\css\dataTables.colvis.jqueryui.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\css\dataTables.colVis.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\button_order.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\exclude_columns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\group_columns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\jqueryui.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\mouseover.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\new_init.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\restore.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\text.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\title_callback.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\two_tables.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\examples\two_tables_identical.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\js\dataTables.colVis.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\js\dataTables.colVis.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\License.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\css\dataTables.fixedColumns.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\css\dataTables.fixedColumns.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\bootstrap.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\colvis.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\col_filter.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\css_size.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\index_column.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\left_right_columns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\right_column.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\rowspan.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\server-side-processing.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\size_fixed.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\size_fluid.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\examples\two_columns.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\js\dataTables.fixedColumns.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\js\dataTables.fixedColumns.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\License.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\css\dataTables.fixedHeader.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\css\dataTables.fixedHeader.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\header_footer.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\top_left_right.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\two_tables.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\examples\zIndexes.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\js\dataTables.fixedHeader.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\js\dataTables.fixedHeader.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedHeader\Readme.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\css\dataTables.keyTable.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\css\dataTables.keyTable.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\examples\events.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\examples\html.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\examples\scrolling.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\js\dataTables.keyTable.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\js\dataTables.keyTable.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\KeyTable\Readme.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\css\dataTables.responsive.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\column-control.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\custom-renderer.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\disable-child-rows.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\right-column.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\child-rows\whole-row-control.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\auto.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\classes.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\complexHeader.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\fixedHeader.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\display-control\init-classes.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\ajax.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\className.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\default.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\new.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\initialisation\option.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\styling\bootstrap.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\styling\compact.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\styling\foundation.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\styling\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\examples\styling\scrolling.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\js\dataTables.responsive.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\js\dataTables.responsive.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\License.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\css\dataTables.scroller.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\css\dataTables.scroller.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\api_scrolling.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\data\2500.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\large_js_source.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\server-side_processing.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\state_saving.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\images\loading-background.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\js\dataTables.scroller.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\js\dataTables.scroller.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\Readme.txt" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\css\dataTables.tableTools.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\css\dataTables.tableTools.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\ajax.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\alter_buttons.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\bootstrap.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\button_text.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\collection.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\defaults.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\index.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\jqueryui.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\multiple_tables.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\multi_instance.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\new_init.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\pdf_message.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\plug-in.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\select_column.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\select_multi.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\select_os.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\select_single.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\simple.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\examples\swf_path.html" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\collection.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\collection_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\copy.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\copy_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\csv.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\csv_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\pdf.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\pdf_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\print.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\print_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\xls.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\xls_hover.png" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\js\dataTables.tableTools.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\js\dataTables.tableTools.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\swf\copy_csv_xls.swf" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\swf\copy_csv_xls_pdf.swf" />
+    <Content Include="Contents\Base\plugins\datatables\images\sort_asc.png" />
+    <Content Include="Contents\Base\plugins\datatables\images\sort_asc_disabled.png" />
+    <Content Include="Contents\Base\plugins\datatables\images\sort_both.png" />
+    <Content Include="Contents\Base\plugins\datatables\images\sort_desc.png" />
+    <Content Include="Contents\Base\plugins\datatables\images\sort_desc_disabled.png" />
+    <Content Include="Contents\Base\plugins\datatables\jquery.dataTables.css" />
+    <Content Include="Contents\Base\plugins\datatables\jquery.dataTables.js" />
+    <Content Include="Contents\Base\plugins\datatables\jquery.dataTables.min.css" />
+    <Content Include="Contents\Base\plugins\datatables\jquery.dataTables.min.js" />
+    <Content Include="Contents\Base\plugins\datatables\jquery.dataTables_themeroller.css" />
+    <Content Include="Contents\Base\plugins\datatables\select.dataTables.min.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.min.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.standalone.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.standalone.min.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.min.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.standalone.css" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.standalone.min.css" />
+    <Content Include="Contents\Base\plugins\datepicker\js\bootstrap-datepicker.js" />
+    <Content Include="Contents\Base\plugins\datepicker\js\bootstrap-datepicker.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker-en-CA.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ar-tn.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ar.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.az.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.bg.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.bm.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.bn.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.br.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.bs.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ca.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.cs.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.cy.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.da.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.de.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.el.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-AU.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-CA.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-GB.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-IE.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-NZ.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.en-ZA.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.eo.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.es.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.et.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.eu.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.fa.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.fi.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.fo.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.fr-CH.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.fr.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.gl.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.he.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.hi.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.hr.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.hu.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.hy.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.id.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.is.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.it-CH.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.it.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ja.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ka.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.kh.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.kk.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.km.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ko.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.kr.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.lt.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.lv.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.me.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.mk.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.mn.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ms.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.nl-BE.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.nl.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.no.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.oc.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.pl.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.pt-BR.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.pt.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ro.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.rs-latin.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.rs.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ru.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.si.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sk.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sl.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sq.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sr-latin.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sr.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sv.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.sw.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.ta.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.tg.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.th.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.tk.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.tr.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.uk.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.uz-cyrl.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.uz-latn.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.vi.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.zh-CN.min.js" />
+    <Content Include="Contents\Base\plugins\datepicker\locales\bootstrap-datepicker.zh-TW.min.js" />
+    <Content Include="Contents\Base\plugins\gojs\2.3.8_release_go.js" />
+    <Content Include="Contents\Base\plugins\gojs\_init.js" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\dist\image-uploader.min.css" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\dist\image-uploader.min.js" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\fonts\iu.svg" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\index.html" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\src\image-uploader.css" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\src\image-uploader.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\bindings\inputmask.binding.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\bindings\inputmask.binding.min.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\inputmask.es6.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\inputmask.es6.min.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\inputmask.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\inputmask.min.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\jquery.inputmask.js" />
+    <Content Include="Contents\Base\plugins\jquery.inputmask\jquery.inputmask.min.js" />
+    <Content Include="Contents\Base\plugins\js4export\buttons-html5-min-131.js" />
+    <Content Include="Contents\Base\plugins\js4export\jszip-min-313.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\check-overflow.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\date-from-array.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-anything.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-array.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-object.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-string-and-array.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-string-and-format.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\from-string.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\local.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\parsing-flags.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\utc.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\create\valid.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\abs.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\add-subtract.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\as.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\bubble.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\clone.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\constructor.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\create.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\duration.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\get.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\humanize.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\iso-string.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\prototype.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\duration\valid.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\format\format.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\base-config.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\calendar.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\constructor.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\en.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\formats.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\invalid.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\lists.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\locale.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\locales.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\ordinal.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\pre-post-format.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\prototype.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\relative.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\locale\set.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\add-subtract.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\calendar.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\clone.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\compare.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\constructor.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\creation-data.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\diff.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\format.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\from.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\get-set.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\locale.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\min-max.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\moment.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\now.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\prototype.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\start-end-of.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\to-type.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\to.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\moment\valid.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\parse\regex.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\parse\token.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\aliases.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\constants.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\day-of-month.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\day-of-week.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\day-of-year.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\hour.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\millisecond.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\minute.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\month.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\offset.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\priorities.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\quarter.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\second.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\timestamp.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\timezone.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\units.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\week-calendar-utils.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\week-year.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\week.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\units\year.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\abs-ceil.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\abs-floor.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\abs-round.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\compare-arrays.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\defaults.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\deprecate.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\extend.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\has-own-prop.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\hooks.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\index-of.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-array.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-date.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-function.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-number.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-object-empty.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-object.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\is-undefined.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\keys.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\map.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\mod.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\some.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\to-int.js" />
+    <Content Include="Contents\Base\plugins\moment\lib\utils\zero-fill.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\af.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-dz.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-kw.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-ly.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-ma.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-sa.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar-tn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ar.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\az.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\be.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\bg.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\bm.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\bn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\bo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\br.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\bs.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ca.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\cs.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\cv.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\cy.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\da.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\de-at.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\de-ch.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\de.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\dv.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\el.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\en-au.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\en-ca.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\en-gb.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\en-ie.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\en-nz.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\eo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\es-do.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\es-us.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\es.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\et.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\eu.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fa.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fi.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fr-ca.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fr-ch.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fr.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\fy.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\gd.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\gl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\gom-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\gu.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\he.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\hi.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\hr.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\hu.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\hy-am.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\id.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\is.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\it.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ja.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\jv.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ka.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\kk.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\km.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\kn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ko.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ky.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\lb.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\lo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\lt.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\lv.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\me.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\mi.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\mk.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ml.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\mr.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ms-my.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ms.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\mt.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\my.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\nb.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ne.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\nl-be.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\nl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\nn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\pa-in.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\pl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\pt-br.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\pt.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ro.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ru.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sd.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\se.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\si.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sk.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sq.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sr-cyrl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sr.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ss.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sv.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\sw.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ta.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\te.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tet.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\th.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tl-ph.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tlh.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tr.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tzl.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tzm-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\tzm.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\uk.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\ur.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\uz-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\uz.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\vi.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\x-pseudo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\yo.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\zh-cn.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\zh-hk.js" />
+    <Content Include="Contents\Base\plugins\moment\locale\zh-tw.js" />
+    <Content Include="Contents\Base\plugins\moment\modernizr-2.6.2.js" />
+    <Content Include="Contents\Base\plugins\moment\moment-with-locales.js" />
+    <Content Include="Contents\Base\plugins\moment\moment-with-locales.min.js" />
+    <Content Include="Contents\Base\plugins\moment\moment.js" />
+    <Content Include="Contents\Base\plugins\moment\moment.min.js" />
+    <Content Include="Contents\Base\plugins\moment\test\helpers\common-locale.js" />
+    <Content Include="Contents\Base\plugins\moment\test\helpers\deprecation-handler.js" />
+    <Content Include="Contents\Base\plugins\moment\test\helpers\dst.js" />
+    <Content Include="Contents\Base\plugins\moment\test\helpers\each.js" />
+    <Content Include="Contents\Base\plugins\moment\test\helpers\object-keys.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\af.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-dz.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-kw.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-ly.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-ma.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-sa.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar-tn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ar.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\az.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\be.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\bg.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\bm.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\bn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\bo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\br.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\bs.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ca.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\cs.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\cv.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\cy.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\da.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\de-at.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\de-ch.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\de.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\dv.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\el.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en-au.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en-ca.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en-gb.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en-ie.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en-nz.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\en.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\eo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\es-do.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\es-us.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\es.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\et.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\eu.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fa.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fi.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fr-ca.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fr-ch.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fr.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\fy.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\gd.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\gl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\gom-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\gu.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\he.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\hi.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\hr.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\hu.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\hy-am.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\id.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\is.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\it.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ja.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\jv.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ka.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\kk.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\km.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\kn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ko.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ky.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\lb.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\lo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\lt.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\lv.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\me.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\mi.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\mk.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ml.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\mr.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ms-my.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ms.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\mt.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\my.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\nb.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ne.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\nl-be.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\nl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\nn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\pa-in.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\pl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\pt-br.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\pt.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ro.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ru.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sd.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\se.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\si.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sk.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sq.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sr-cyrl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sr.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ss.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sv.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\sw.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ta.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\te.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tet.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\th.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tl-ph.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tlh.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tr.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tzl.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tzm-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\tzm.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\uk.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\ur.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\uz-latn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\uz.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\vi.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\x-pseudo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\yo.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\zh-cn.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\zh-hk.js" />
+    <Content Include="Contents\Base\plugins\moment\test\locale\zh-tw.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\add_subtract.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\calendar.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\create.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\creation-data.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\days_in_month.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\days_in_year.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\deprecate.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\diff.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\duration.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\duration_from_moments.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\duration_invalid.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\format.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\from_to.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\getters_setters.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\instanceof.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\invalid.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_after.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_array.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_before.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_between.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_date.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_moment.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_number.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_same.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_same_or_after.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_same_or_before.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\is_valid.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\leapyear.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\listers.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\locale.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\locale_inheritance.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\locale_update.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\min_max.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\mutable.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\normalize_units.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\now.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\parsing_flags.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\preparse_postformat.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\quarter.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\relative_time.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\start_end_of.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\string_prototype.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\to_type.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\utc.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\utc_offset.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\weekday.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\weeks.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\weeks_in_year.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\week_year.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\zones.js" />
+    <Content Include="Contents\Base\plugins\moment\test\moment\zone_switching.js" />
+    <Content Include="Contents\Base\plugins\moment\test\qunit.js" />
+    <Content Include="Contents\Base\plugins\notify\dist\bootstrap-notify.js" />
+    <Content Include="Contents\Base\plugins\notify\dist\bootstrap-notify.min.js" />
+    <Content Include="Contents\Base\plugins\notify\dist\Gruntfile.js" />
+    <Content Include="Contents\Base\plugins\notify\dist\package.js" />
+    <Content Include="Contents\Base\plugins\notify\dist\test_meteor.js" />
+    <Content Include="Contents\Base\plugins\notify\notify.css" />
+    <Content Include="Contents\Base\plugins\notify\notify.js" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\fonts\iu.eot" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\fonts\iu.ttf" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\fonts\iu.woff" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\LICENSE" />
+    <Content Include="Contents\Base\plugins\image-uploader-master\README.md" />
+    <None Include="Contents\Base\plugins\signalR\jquery-1.6.4-vsdoc.js" />
+    <Content Include="Contents\Base\plugins\preloader\preloader.css" />
+    <Content Include="Contents\Base\plugins\signalR\jquery-1.6.4.js" />
+    <Content Include="Contents\Base\plugins\signalR\jquery-1.6.4.min.js" />
+    <Content Include="Contents\Base\plugins\signalR\jquery.signalR-2.4.3.js" />
+    <Content Include="Contents\Base\plugins\signalR\jquery.signalR-2.4.3.min.js" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.css" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.js" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.min.css" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.min.js" />
+    <Content Include="Contents\Base\plugins\TSFramework\jquery.form.js" />
+    <Content Include="Contents\Base\plugins\TSFramework\TSFramework.LandingPage.js" />
+    <Content Include="Contents\Base\plugins\TSFramework\TSFramework.css" />
+    <Content Include="Contents\Base\plugins\TSFramework\TSFramework.js" />
+    <Content Include="Contents\Base\plugins\validate\additional-methods.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.unobtrusive-ajax.js" />
+    <None Include="Contents\Base\plugins\validate\jquery.validate-vsdoc.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.validate.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.validate.min.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.validate.unobtrusive.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Contents\Base\plugins\validate\jquery.validate.v1.15.1.js" />
+    <Content Include="Contents\Base\sound\notify\error.mp3" />
+    <Content Include="Contents\Base\sound\notify\modal.wav" />
+    <Content Include="Contents\Base\sound\notify\notify.wav" />
+    <Content Include="Contents\Base\sound\notify\success.mp3" />
+    <Content Include="Contents\css\FrontEndStyle.css" />
+    <Content Include="Contents\css\positive-zoom.css" />
+    <Content Include="Contents\FE\about.html" />
+    <Content Include="Contents\FE\contact-us.html" />
+    <Content Include="Contents\FE\css\bootstrap.css" />
+    <Content Include="Contents\FE\css\fonts.css" />
+    <Content Include="Contents\FE\css\style.css" />
+    <Content Include="Contents\FE\fonts\fl-bigmug-line.svg" />
+    <Content Include="Contents\FE\fonts\fontawesome-webfont.svg" />
+    <Content Include="Contents\FE\fonts\lg.svg" />
+    <Content Include="Contents\FE\fonts\materialdesignicons-webfont.svg" />
+    <Content Include="Contents\FE\images\about-1-519x564.jpg" />
+    <Content Include="Contents\FE\images\ajax-loader.gif" />
+    <Content Include="Contents\FE\images\bg-counter-2.jpg" />
+    <Content Include="Contents\FE\images\bg-pattern-boxed.png" />
+    <Content Include="Contents\FE\images\breadcrumbs-bg.jpg" />
+    <Content Include="Contents\FE\images\cta-1-368x420.jpg" />
+    <Content Include="Contents\FE\images\cta-2-368x420.jpg" />
+    <Content Include="Contents\FE\images\cta-3-368x420.jpg" />
+    <Content Include="Contents\FE\images\favicon.ico" />
+    <Content Include="Contents\FE\images\gallery-image-1-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-1-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-11-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-11-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-12-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-12-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-13-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-13-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-14-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-14-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-15-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-15-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-16-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-16-420x308.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-2-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-2-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-3-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-3-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-3-330x240.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-4-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-4-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-5-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-5-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-6-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-6-270x195.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-7-1200x800-original.jpg" />
+    <Content Include="Contents\FE\images\gallery-image-7-270x195.jpg" />
+    <Content Include="Contents\FE\images\gmap_marker.png" />
+    <Content Include="Contents\FE\images\gmap_marker_active.png" />
+    <Content Include="Contents\FE\images\ie8-panel\warning_bar_0000_us.jpg" />
+    <Content Include="Contents\FE\images\index-3-556x382.jpg" />
+    <Content Include="Contents\FE\images\intense_02.jpg" />
+    <Content Include="Contents\FE\images\intense_big_02.jpg" />
+    <Content Include="Contents\FE\images\loading.gif" />
+    <Content Include="Contents\FE\images\logo-default-450x37.png" />
+    <Content Include="Contents\FE\images\parallax-1-1920x850.jpg" />
+    <Content Include="Contents\FE\images\preloader.gif" />
+    <Content Include="Contents\FE\images\preloader.png" />
+    <Content Include="Contents\FE\images\product-big-1-600x366.jpg" />
+    <Content Include="Contents\FE\images\product-big-2-600x366.jpg" />
+    <Content Include="Contents\FE\images\slider-4-slide-1-1920x678.jpg" />
+    <Content Include="Contents\FE\images\slider-4-slide-2-1920x678.jpg" />
+    <Content Include="Contents\FE\images\slider-4-slide-3-1920x678.jpg" />
+    <Content Include="Contents\FE\images\user-1-118x118.jpg" />
+    <Content Include="Contents\FE\images\user-16-100x100.jpg" />
+    <Content Include="Contents\FE\images\user-17-100x100.jpg" />
+    <Content Include="Contents\FE\images\user-18-100x100.jpg" />
+    <Content Include="Contents\FE\images\user-2-118x118.jpg" />
+    <Content Include="Contents\FE\images\user-3-118x118.jpg" />
+    <Content Include="Contents\FE\images\user-4-118x118.jpg" />
+    <Content Include="Contents\FE\images\video-play.png" />
+    <Content Include="Contents\FE\images\vimeo-play.png" />
+    <Content Include="Contents\FE\images\youtube-play.png" />
+    <Content Include="Contents\FE\images\_blank.png" />
+    <Content Include="Contents\FE\index.html" />
+    <Content Include="Contents\FE\js\core.min.js" />
+    <Content Include="Contents\FE\js\script.js" />
+    <Content Include="Contents\FE\typography.html" />
+    <Content Include="Contents\imgs\avatars\1\avartar.jpg" />
+    <Content Include="Contents\imgs\avatars\2\avatar.gif" />
+    <Content Include="Contents\imgs\background\home_background.jpg" />
+    <Content Include="Contents\imgs\background\pic-default.png" />
+    <Content Include="Contents\imgs\background\tintuc-default.png" />
+    <Content Include="Contents\imgs\nation\language\language_ch.svg" />
+    <Content Include="Contents\imgs\nation\language\language_en.svg" />
+    <Content Include="Contents\imgs\nation\language\language_ko.svg" />
+    <Content Include="Contents\imgs\nation\language\language_ru.svg" />
+    <Content Include="Contents\imgs\nation\language\language_vi.svg" />
+    <Content Include="Contents\imgs\slides\1.jpg" />
+    <Content Include="Contents\imgs\slides\2.jpg" />
+    <Content Include="Contents\imgs\slides\3.jpg" />
+    <Content Include="Contents\imgs\slides\slide1.jpg" />
+    <Content Include="Contents\imgs\slides\slide1.png" />
+    <Content Include="Contents\imgs\slides\slide2.jpg" />
+    <Content Include="Contents\imgs\slides\slide3.jpg" />
+    <Content Include="Contents\js\BackEnd\BE-ConfigBreadcrumb.js" />
+    <Content Include="Contents\js\BackEnd\MajorConfigDataTable.js" />
+    <Content Include="Contents\js\CaptchaCongif.js" />
+    <Content Include="Contents\js\positive-zoom.js" />
+    <Content Include="Contents\js\RenderDiemXepHang.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\banner.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\bootstrap-iconpicker_3x.png" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\bootstrap-iconpicker_4x.png" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\css\docs.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\css\pygments-manni.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\css\bootstrap-iconpicker.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\css\bootstrap-iconpicker.min.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\js\bootstrap-iconpicker-iconset-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\js\bootstrap-iconpicker-iconset-all.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\js\bootstrap-iconpicker.bundle.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\js\bootstrap-iconpicker.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\dist\js\bootstrap-iconpicker.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\gruntfile.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\css\elusive-icons.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\css\elusive-icons.min.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\fonts\Elusive-Icons.svg" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\css\map-icons.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\css\map-icons.min.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\fonts\map-icons.dev.svg" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\fonts\map-icons.svg" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\index.html" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\index_v3x.html" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\css\bootstrap-iconpicker.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\bootstrap-iconpicker.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-elusiveicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-flagicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-fontawesome-4-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-fontawesome-5-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-glyphicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-ionicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-mapicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-materialdesign-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-octicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-typicon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\src\js\iconset\iconset-weathericon-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\test\index.html" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\test\test.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\util\extract.js" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-multiselect\css\bootstrap-multiselect.css" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-multiselect\js\bootstrap-multiselect.js" />
+    <Content Include="Contents\Modules\Sys\plugins\cronBuilder\jquery-cron-quartz.css" />
+    <Content Include="Contents\Modules\Sys\plugins\cronBuilder\jquery-cron-quartz.js" />
+    <Content Include="Contents\Modules\Sys\plugins\cronBuilder\jquery-cron-quartz.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\cRonstrue\cronstrue.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\cRonstrue\require.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\dist\css\fontawesome-iconpicker.css" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\dist\css\fontawesome-iconpicker.min.css" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\dist\js\fontawesome-iconpicker.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\dist\js\fontawesome-iconpicker.min.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\icon-128.png" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\icon.png" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\popup.html" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\popup.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\screenshot.png" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\Gruntfile.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\index.html" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\js\iconpicker.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\js\jquery.ui.pos.js" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\js\license.js" />
+    <Content Include="Contents\Modules\Sys\plugins\iconpicker\bootstrap-iconpicker-iconset-all.js" />
+    <Content Include="Contents\Modules\Sys\plugins\iconpicker\bootstrap-iconpicker.css" />
+    <Content Include="Contents\Modules\Sys\plugins\iconpicker\bootstrap-iconpicker.js" />
+    <Content Include="Contents\Modules\Sys\plugins\iconpicker\bootstrap.v3.3.7.js" />
+    <Content Include="Contents\pannellum\pannellum.css" />
+    <Content Include="Contents\pannellum\pannellum.htm" />
+    <Content Include="Contents\pannellum\pannellum.js" />
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Global.asax" />
+    <Content Include="Libraries\Authorities\EPPlus.dll" />
+    <Content Include="Libraries\Authorities\Plugable.SQLProcedureAuthority.dll" />
+    <Content Include="Libraries\Jobs\Jobs.RefreshApp.dll" />
+    <Content Include="Libraries\Jobs\Jobs.SyncData.dll" />
+    <Content Include="Libraries\Procedures\Plugable.SQLProcedureProcessor.dll" />
+    <Content Include="Scripts\bootstrap.bundle.js" />
+    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.esm.js" />
+    <Content Include="Scripts\bootstrap.esm.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Contents\File\FileMau\TongHopNgayNghiConLai.xlsx" />
+    <None Include="Scripts\jquery-1.6.4-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.6.4.js" />
+    <Content Include="Scripts\jquery-1.6.4.min.js" />
+    <Content Include="Scripts\jquery.signalR-2.4.3.js" />
+    <Content Include="Scripts\jquery.signalR-2.4.3.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Contents\FE\bat\phpmailer\class.phpmailer.php" />
+    <Content Include="Contents\FE\bat\phpmailer\class.pop3.php" />
+    <Content Include="Contents\FE\bat\phpmailer\class.smtp.php" />
+    <Content Include="Contents\FE\bat\phpmailer\PHPMailerAutoload.php" />
+    <Content Include="Contents\FE\bat\rd-mailform.config.json" />
+    <Content Include="Contents\FE\bat\rd-mailform.php" />
+    <Content Include="Contents\FE\bat\rd-mailform.tpl" />
+    <Content Include="Contents\FE\bat\rd-search.php" />
+    <Content Include="Contents\FE\bat\reCaptcha.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\autoload.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\ReCaptcha.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod\Curl.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod\CurlPost.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod\Post.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod\Socket.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestMethod\SocketPost.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\RequestParameters.php" />
+    <Content Include="Contents\FE\bat\ReCaptcha\Response.php" />
+    <Content Include="Contents\FE\fonts\fl-bigmug-line.eot" />
+    <Content Include="Contents\FE\fonts\fl-bigmug-line.ttf" />
+    <Content Include="Contents\FE\fonts\fl-bigmug-line.woff" />
+    <Content Include="Contents\FE\fonts\fontawesome-webfont.eot" />
+    <Content Include="Contents\FE\fonts\fontawesome-webfont.ttf" />
+    <Content Include="Contents\FE\fonts\fontawesome-webfont.woff" />
+    <Content Include="Contents\FE\fonts\fontawesome-webfont.woff2" />
+    <Content Include="Contents\FE\fonts\FontAwesome.otf" />
+    <Content Include="Contents\FE\fonts\lg.eot" />
+    <Content Include="Contents\FE\fonts\lg.ttf" />
+    <Content Include="Contents\FE\fonts\lg.woff" />
+    <Content Include="Contents\FE\fonts\materialdesignicons-webfont.eot" />
+    <Content Include="Contents\FE\fonts\materialdesignicons-webfont.ttf" />
+    <Content Include="Contents\FE\fonts\materialdesignicons-webfont.woff" />
+    <Content Include="Contents\FE\fonts\materialdesignicons-webfont.woff2" />
+    <Content Include="Contents\FE\fonts\MaterialIcons-Regular.eot" />
+    <Content Include="Contents\FE\fonts\MaterialIcons-Regular.ijmap" />
+    <Content Include="Contents\FE\fonts\MaterialIcons-Regular.ttf" />
+    <Content Include="Contents\FE\fonts\MaterialIcons-Regular.woff" />
+    <Content Include="Contents\FE\fonts\MaterialIcons-Regular.woff2" />
+    <Content Include="Contents\File\GoogleService\ttdieuhanhdulich3-1708c2399f78.json" />
+    <Content Include="Contents\File\MauImport\FIleMauTheHanhNghe.xlsx" />
+    <Content Include="Contents\File\TaiLieu\TaiLieuTichHop.pdf" />
+    <Content Include="Contents\File\TaiLieu\TaiLieuTichHopDoanhNghiep.pdf" />
+    <Content Include="Contents\Chatbot\chatbot-dulich-drln-93c4fad6d02d.json" />
+    <Content Include="Contents\pannellum\changelog.md" />
+    <Content Include="Contents\pannellum\COPYING" />
+    <Content Include="Contents\pannellum\readme.md" />
+    <Content Include="Contents\pannellum\VERSION" />
+    <Content Include="Contents\File\FileMau\PhieuCayXanh_TheoKhoiLuong_20240703161950.xlsx" />
+    <Content Include="Contents\File\MauImport\FileMauImport.xlsx" />
+    <Content Include="Contents\File\MauImport\MauImportDienGiaiCongViec.xlsx" />
+    <Content Include="Contents\File\FileMau\File_Import_User.xlsx" />
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\DLAo.pubxml" />
+    <Content Include="Scripts\bootstrap.min.js.map" />
+    <Content Include="Scripts\bootstrap.js.map" />
+    <Content Include="Scripts\bootstrap.esm.min.js.map" />
+    <Content Include="Scripts\bootstrap.esm.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.js.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Configs\Modules\" />
+    <Folder Include="Consts\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\coming-soon\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\dashboard-2\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\dashboard-3\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\dashboard-4\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\dashboard\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\horizontal\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\landing-1\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\landing-2\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\login\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\starter\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\two-menus-1\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\layouts\_commons\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\accordions\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\badges\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\button-groups\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\page-error\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\page-invoice\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\page-pricing\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\pagination\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\starter\" />
+    <Folder Include="Contents\Base\plugins\ace_v4\views\pages\typography\" />
+    <Folder Include="Contents\File\FileConfirm\" />
+    <Folder Include="Contents\imgs\notification\" />
+    <Folder Include="JobLogs\" />
+    <Folder Include="Jobs\" />
+    <Folder Include="Logs\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Configs\AppSettings.config" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\materialicons-outlined.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\materialicons-outlined.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\materialicons-regular.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\materialicons-regular.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-bold.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-bold.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-light.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-light.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-regular.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-regular.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-semibold.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\assets\fonts\opensans-semibold.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-slim.css.map" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace-themes.css.map" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\css\ace.css.map" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\js\ace.js.map" />
+    <Content Include="Contents\Base\plugins\ace_v4\dist\js\ace.min.js.map" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-brands-400.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-brands-400.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-brands-400.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-brands-400.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-regular-400.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-regular-400.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-regular-400.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-regular-400.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-solid-900.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-solid-900.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-solid-900.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\%40fortawesome\fontawesome-free\webfonts\fa-solid-900.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\fonts\eva-icons.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\fonts\eva-icons.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\fonts\eva-icons.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\eva-icons\style\fonts\eva-icons.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-brands-400.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-brands-400.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-brands-400.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-brands-400.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-regular-400.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-regular-400.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-regular-400.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-regular-400.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-solid-900.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-solid-900.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-solid-900.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\fortawesome\fontawesome-free\webfonts\fa-solid-900.woff2" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jam-icons\fonts\jam-icons.eot" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jam-icons\fonts\jam-icons.ttf" />
+    <Content Include="Contents\Base\plugins\ace_v4\node_modules\jam-icons\fonts\jam-icons.woff" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\navbar-message.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\navbar-notif.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\navbar-task.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\sidebar-dashboard-3.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\sidebar-horizontal.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\layouts\sidebar.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\asides\activities.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\asides\conversations.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\cards\members.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\activity.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\conversation.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\members.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\order.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\products.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\stats.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-2\tasks.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-3\members.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-3\tasks.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\activity.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\conversations.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\domains.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\members.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\stats.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard-4\tasks.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\conversation.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\products.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\stats1.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\stats2.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\tasks.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\dashboard\transfers.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\form-basic\states.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\form-more\states.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\horizontal\tasks.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\page-inbox\messages.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\page-profile\activity.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\page-profile\timeline.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\page-search\result1.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\page-search\result2.json" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\table-basic\domains1.csv" />
+    <Content Include="Contents\Base\plugins\ace_v4\views\data\pages\table-datatables\employees.csv" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="Contents\Base\plugins\bootstrap-datetimepicker\fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\common.scss" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Buttons\css\mixins.scss" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColReorder\Readme.md" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\ColVis\Readme.md" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\FixedColumns\Readme.md" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\css\dataTables.responsive.scss" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Responsive\Readme.md" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\Scroller\examples\data\ssp.php" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\psd\collection.psd" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\psd\copy document.psd" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\psd\file_types.psd" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\images\psd\printer.psd" />
+    <Content Include="Contents\Base\plugins\datatables\extensions\TableTools\Readme.md" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.css.map" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker.standalone.css.map" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.css.map" />
+    <Content Include="Contents\Base\plugins\datepicker\css\bootstrap-datepicker3.standalone.css.map" />
+    <Content Include="Contents\Base\plugins\notify\dist\bower.json" />
+    <Content Include="Contents\Base\plugins\notify\dist\composer.json" />
+    <Content Include="Contents\Base\plugins\notify\dist\jshintrc.json" />
+    <Content Include="Contents\Base\plugins\notify\dist\LICENSE" />
+    <Content Include="Contents\Base\plugins\notify\dist\package.json" />
+    <Content Include="Contents\Base\plugins\notify\dist\README.md" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.less" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.min.js.map" />
+    <Content Include="Contents\Base\plugins\toastr\toastr.scss" />
+    <Content Include="Contents\Modules\Sys\EmailTemplates\_TemplateNewUser.cshtml" />
+    <Content Include="Contents\Modules\Sys\EmailTemplates\_TemplateResetPassword.cshtml" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\.gitignore" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\.travis.yml" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\bower.json" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\docs\CHANGELOG.md" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\docs\SUPPORTED.md" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\fonts\Elusive-Icons.eot" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\fonts\Elusive-Icons.ttf" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\elusive-icons-2.0.0\fonts\Elusive-Icons.woff" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\fonts\map-icons.eot" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\fonts\map-icons.ttf" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\icon-fonts\map-icons-2.1.0\fonts\map-icons.woff" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\LICENSE" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\package.json" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-iconpicker-1.10.0\README.md" />
+    <Content Include="Contents\Modules\Sys\plugins\bootstrap-multiselect\less\bootstrap-multiselect.less" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\.gitignore" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\.npmignore" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\.travis.yml" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\CODE_OF_CONDUCT.md" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\composer.json" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\CONTRIBUTING.md" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\LICENSE" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\manifest.json" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\extension\screenshot.psd" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\LICENSE" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\package-lock.json" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\package.json" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\README.md" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\icon.psd" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\less\iconpicker.less" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\less\popovers.less" />
+    <Content Include="Contents\Modules\Sys\plugins\fontawesome-iconpicker-3.0.0\src\less\variables.less" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core.Cate\Core.Cate.csproj">
+      <Project>{72f9f77b-e45d-4eb6-8c6e-cc6e73eb643e}</Project>
+      <Name>Core.Cate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TSFramework.Libs\TSFramework.Libs.csproj">
+      <Project>{C7BB973B-8277-4950-BFFD-C0BE12847D49}</Project>
+      <Name>TSFramework.Libs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>64763</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44387/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>
